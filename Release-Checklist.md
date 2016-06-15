@@ -8,8 +8,8 @@
 1. [ ] Resolve any conflicts
 1. [ ] Make sure your PYTHONPATH points to the latest version of pyopenvr
 1. [ ] Run the following tests:
-  1. [ ] `python examples/hello.py` Does the program run successfully?
-  1. [ ] `python examples/track_hmd.py` Do the matrices (eventually) vary with HMD orientation?
+  1. [ ] `python samples/hello.py` Does the program run successfully?
+  1. [ ] `python samples/track_hmd.py` Do the matrices (eventually) vary with HMD orientation?
   1. [ ] Run unit tests:
     1. [ ] `cd src/tests` 
     1. [ ] `nosetests` Do all the tests pass?

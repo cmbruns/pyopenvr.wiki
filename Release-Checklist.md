@@ -1,5 +1,6 @@
 ###Follow these steps to create and distribute a new release of pyopenvr.
 
+1. [ ] Synchronize local working copies of both openvr and pyopenvr git repositories
 1. [ ] Increment version number in src/openvr/version.py
   * First two numbers are the OpenVR product and major versions, e.g. "0.9"
   * The third number has 4 digits, and consists of two digits for the OpenVR minor/patch version, and two digits for the pyopenvr release version. e.g. "0.9.2002" for the second release of pyopenvr for OpenVR version 0.9.20

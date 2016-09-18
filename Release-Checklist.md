@@ -4,6 +4,7 @@
 1. [ ] Increment version number in src/openvr/version.py
   * First two numbers are the OpenVR product and major versions, e.g. "0.9"
   * The third number has 4 digits, and consists of two digits for the OpenVR minor/patch version, and two digits for the pyopenvr release version. e.g. "0.9.2002" for the second release of pyopenvr for OpenVR version 0.9.20
+1. [ ] Make sure latest openvr shared libraries are copied and renamed from openvr/bin/whatever/[lib]openvr_api.[dll,so,dylib] to pyopenvr/src/openvr/libopenvr_api_[32,64].[dll,so,dylib]
 1. [ ] Commit changes locally
 1. [ ] Pull latest version of branch from github
 1. [ ] Resolve any conflicts

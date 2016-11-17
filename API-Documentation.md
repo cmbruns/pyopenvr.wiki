@@ -12,3 +12,10 @@ For example:
  help(openvr)
 ```
 
+The C++ function call
+
+`vr::IVRSystem * system = vr::VR_Init( peError, vr::VRApplication_Scene )`
+
+becomes python
+
+`system = openvr.init(openvr.VRApplication_Scene)`

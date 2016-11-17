@@ -4,7 +4,7 @@ pyopenvr is a wrapper around the C-language API, documented at:
 https://github.com/ValveSoftware/openvr/wiki/API-Documentation
 
 pyopenvr functions DO have docstrings, so some API documentation can be discovered using python introspection.
-For example
+For example:
 
 ```
  import openvr

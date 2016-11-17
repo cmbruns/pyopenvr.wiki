@@ -7,9 +7,9 @@ pyopenvr functions DO have docstrings, so some API documentation can be discover
 For example:
 
 ```
- import openvr
- dir(openvr)
- help(openvr)
+>>> import openvr
+>>> dir(openvr)
+>>> help(openvr)
 ```
 
 In general, 

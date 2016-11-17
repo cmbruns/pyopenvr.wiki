@@ -12,7 +12,13 @@ For example:
  help(openvr)
 ```
 
-The C++ function call
+In general, 
+* The C++ namespace 'vr::' becomes python module 'openvr.'
+* C++ functions with prefix "VR_" lose the prefix
+* C++ function names that begin with a capital letter, begin with a lower case letter in python
+* C++ functions that take an error pointer argument, instead raise an exception in python if something goes wrong.
+
+Thus the C++ function call
 
 `vr::IVRSystem * system = vr::VR_Init( peError, vr::VRApplication_Scene )`
 

@@ -20,7 +20,7 @@ In general,
 
 Thus the C++ function call
 
-`vr::IVRSystem * system = vr::VR_Init( peError, vr::VRApplication_Scene )`
+`vr::IVRSystem * system = vr::VR_Init( peError, vr::VRApplication_Scene );`
 
 becomes python
 

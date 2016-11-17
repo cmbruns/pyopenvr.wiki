@@ -1,0 +1,14 @@
+At the moment the pyopenvr API is NOT well documentated.
+
+pyopenvr is a wrapper around the C-language API, documented at:
+https://github.com/ValveSoftware/openvr/wiki/API-Documentation
+
+pyopenvr functions have docstrings, so some API documentation can be discovered using python introspection.
+For example
+
+```
+ import openvr
+ dir(openvr)
+ help(openvr)
+```
+

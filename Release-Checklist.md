@@ -1,4 +1,4 @@
-###Follow these steps to create and distribute a new release of pyopenvr.
+### Follow these steps to create and distribute a new release of pyopenvr.
 
 1. [ ] Synchronize local working copies of both openvr and pyopenvr git repositories
 1. [ ] Increment version number in src/openvr/version.py

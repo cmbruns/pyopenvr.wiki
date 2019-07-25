@@ -20,10 +20,10 @@
     1. [ ] `cd src/tests` 
     1. [ ] `nosetests` Do all the tests pass?
   1. [ ] Run src/samples/glfw/hellovr_glfw.py and wear the HMD
-    * Do you see the cubes and the controllers?
-    * Do the grip buttons cause the controllers to vibrate?
-    * Does the trigger button cause the cubes to disappear?
-    * Does the upper menu button hide the controller?
+      * Do you see the cubes and the controllers?
+      * Do the grip buttons cause the controllers to vibrate?
+      * Does the trigger button cause the cubes to disappear?
+      * Does the upper menu button hide the controller?
 1. [ ] Commit any new changes
 1. [ ] Set a git tag with the latest version number, e.g. "1.4.1702"
 1. [ ] Push latest changes to github, INCLUDING TAGS

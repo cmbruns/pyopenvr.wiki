@@ -35,7 +35,7 @@
         1. [ ] Drag resulting dist/... installer onto github release page
     1. [ ] Publish that github release
 1. [ ] Publish release to PyPi
-    1. [ ] `python setup.py sdist`
-    1. [ ] `python setup.py sdist bdist_wininst upload`
+    1. [ ] `python setup.py sdist bdist_wheel bdist_egg`
+    1. [ ] `python setup.py sdist bdist_wheel bdist_egg upload`
 
 Why two different binary windows installers? `bdist_msi` has a better uninstall experience, so I use it for the github distribution. But neither PyPi nor the upload command support `bdist_msi`, so I use `bdist_wininst` for the PyPi distributed version.

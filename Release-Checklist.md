@@ -32,5 +32,5 @@
     1. [ ] Write release notes in the space provided
     1. [ ] Publish that github release
 1. [ ] Publish release to PyPi
-    1. [ ] `python setup.py sdist bdist_wheel bdist_egg`
+    1. [ ] `python -m build --sdist --wheel`
     1. [ ] `python -m twine upload --repository pypi dist/*`

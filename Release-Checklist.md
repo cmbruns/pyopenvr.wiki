@@ -33,4 +33,5 @@
     1. [ ] Publish that github release
 1. [ ] Publish release to PyPi
     1. [ ] `python -m build --sdist --wheel`
+    1. [ ] `twine check dist/*`
     1. [ ] `twine upload --repository pypi dist/*`
